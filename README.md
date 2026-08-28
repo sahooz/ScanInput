@@ -1,8 +1,8 @@
-# Zhuoma Release Packages
+# Scan Input Desktop Release Packages
 
 **Scan Input (卓码大师)** turns an Android phone into a barcode and QR code
 scanner. The phone recognizes codes locally, then routes each result to the
-active desktop cursor through Bluetooth HID or through Zhuoma Desktop over a
+active desktop cursor through Bluetooth HID or through Scan Input Desktop over a
 local Wi-Fi network.
 
 **Language:** English (default) · [简体中文](README.zh-CN.md)
@@ -13,10 +13,10 @@ This repository currently contains desktop packages only:
 
 | Platform | Package | Requirements |
 | --- | --- | --- |
-| macOS Apple silicon | [`zhuomadashi-macos-arm64.dmg`](zhuomadashi-macos-arm64.dmg) | macOS 13 or later; M-series Mac |
-| macOS Intel | [`zhuomadashi-macos-x86_64.dmg`](zhuomadashi-macos-x86_64.dmg) | macOS 13 or later; Intel Mac |
-| Windows | [`zhuomadashi-windows.zip`](zhuomadashi-windows.zip) | 64-bit Windows |
-| Linux | [`zhuomadashi-linux.tar.gz`](zhuomadashi-linux.tar.gz) | 64-bit Linux; see the bundled `RUN_GUIDE.txt` |
+| macOS Apple silicon | [`ScanInput-arm64.dmg`](ScanInput-arm64.dmg) | macOS 13 or later; M-series Mac |
+| macOS Intel | [`ScanInput-x86_64.dmg`](ScanInput-x86_64.dmg) | macOS 13 or later; Intel Mac |
+| Windows | [`ScanInput-windows-x64.zip`](ScanInput-windows-x64.zip) | 64-bit Windows |
+| Linux | [`ScanInput-linux-x86_64.tar.gz`](ScanInput-linux-x86_64.tar.gz) | 64-bit Linux; see the bundled `RUN_GUIDE.txt` |
 
 The Android APK has been removed from this repository and is not available
 as a direct download here. The Android app is coming to Google Play. After it
@@ -37,7 +37,7 @@ locally, and sends it through the selected output route:
 | Method | Data path | Best for |
 | --- | --- | --- |
 | Bluetooth HID | Android → Bluetooth keyboard connection → active cursor | No desktop app; digits, letters, and standard keyboard characters |
-| Local Wi-Fi | Android → TCP service on Zhuoma Desktop → active cursor | Full scan text, including Chinese or other characters HID cannot map |
+| Local Wi-Fi | Android → TCP service on Scan Input Desktop → active cursor | Full scan text, including Chinese or other characters HID cannot map |
 
 Only the selected connection needs to be configured. Wi-Fi uses TCP port
 `9876` by default, and the desktop app displays a connection QR code containing
@@ -48,19 +48,19 @@ the current IP address and port.
 ### macOS
 
 1. Download the package matching your Mac's processor.
-2. Open the DMG and drag `卓码大师PC端.app` to `Applications`.
+2. Open the DMG and drag `Scan Input Desktop.app` to `Applications`.
 3. Launch the app from the Applications folder.
 4. If macOS blocks the first launch, Control-click the app in Finder and
    choose **Open**, or use **System Settings → Privacy & Security → Open
    Anyway**. The current package is temporarily signed and has not completed
    Apple notarization.
-5. Allow Zhuoma Desktop under **System Settings → Privacy & Security →
+5. Allow Scan Input Desktop under **System Settings → Privacy & Security →
    Accessibility**. This permission lets the app type scan results at the
    active cursor.
 
 ### Windows
 
-1. Extract `zhuomadashi-windows.zip` to a folder. Keep the extracted folder
+1. Extract `ScanInput-windows-x64.zip` to a folder. Keep the extracted folder
    structure intact.
 2. Run `DroidCodeScannerPC.exe`.
 3. If Windows Firewall asks for access, allow local-network connections.
@@ -71,8 +71,8 @@ also included in the package.
 
 ### Linux
 
-1. Extract `zhuomadashi-linux.tar.gz`.
-2. Open the extracted `zhuomadashi-linux-x86_64-v1.0.2` directory (the exact
+1. Extract `ScanInput-linux-x86_64.tar.gz`.
+2. Open the extracted `ScanInput-linux-x86_64` directory (the exact
    directory name is shown in the archive).
 3. Install the runtime dependencies listed in `RUN_GUIDE.txt`.
 4. Run:
@@ -122,10 +122,10 @@ five-minute waiting window.
 
 ### Local Wi-Fi
 
-Wi-Fi mode requires Zhuoma Desktop on the computer and supports Android 6.0
+Wi-Fi mode requires Scan Input Desktop on the computer and supports Android 6.0
 or later.
 
-1. Start Zhuoma Desktop and open its connection service.
+1. Start Scan Input Desktop and open its connection service.
 2. Connect the phone and computer to the same local network.
 3. Scan the connection QR code shown by the desktop app with Zhuoma on
    Android.
@@ -146,7 +146,7 @@ client isolation may prevent devices from connecting.
 - Scan history is stored locally on Android and can be searched, copied,
   deleted, cleared, or exported as CSV or Excel files. A connection QR code is
   used for pairing and is not added to scan history.
-- Zhuoma Desktop keeps its own local history of received scans. It supports
+- Scan Input Desktop keeps its own local history of received scans. It supports
   pagination, multi-selection, deletion, clearing, and CSV or Excel export;
   phone and desktop history are separate local records.
 - Scan output can use no suffix, Enter, or Tab. Vibration, sound feedback,

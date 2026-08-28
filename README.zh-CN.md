@@ -11,10 +11,10 @@
 
 | 平台 | 发布包 | 系统要求 |
 | --- | --- | --- |
-| macOS Apple 芯片 | [`zhuomadashi-macos-arm64.dmg`](zhuomadashi-macos-arm64.dmg) | macOS 13 或更高版本；M 系列 Mac |
-| macOS Intel 芯片 | [`zhuomadashi-macos-x86_64.dmg`](zhuomadashi-macos-x86_64.dmg) | macOS 13 或更高版本；Intel Mac |
-| Windows | [`zhuomadashi-windows.zip`](zhuomadashi-windows.zip) | 64 位 Windows |
-| Linux | [`zhuomadashi-linux.tar.gz`](zhuomadashi-linux.tar.gz) | 64 位 Linux；请阅读包内 `RUN_GUIDE.txt` |
+| macOS Apple 芯片 | [`ScanInput-arm64.dmg`](ScanInput-arm64.dmg) | macOS 13 或更高版本；M 系列 Mac |
+| macOS Intel 芯片 | [`ScanInput-x86_64.dmg`](ScanInput-x86_64.dmg) | macOS 13 或更高版本；Intel Mac |
+| Windows | [`ScanInput-windows-x64.zip`](ScanInput-windows-x64.zip) | 64 位 Windows |
+| Linux | [`ScanInput-linux-x86_64.tar.gz`](ScanInput-linux-x86_64.tar.gz) | 64 位 Linux；请阅读包内 `RUN_GUIDE.txt` |
 
 Android APK 已从本仓库删除，此处不再提供直接下载。Android App 正在上架
 Google Play；上架后请通过[官网](https://codescanner.xinyanruanjian.com/)
@@ -42,7 +42,8 @@ Android App 可以使用相机或相册识别条码、二维码，在手机本�
 ### macOS
 
 1. 根据 Mac 芯片下载对应的 DMG。
-2. 打开 DMG，将 `卓码大师PC端.app` 拖到 `Applications`（应用程序）。
+2. 打开 DMG，将 `Scan Input Desktop.app`（中文系统显示为“卓码大师PC端”）拖到
+   `Applications`（应用程序）。
 3. 从“应用程序”文件夹启动应用。
 4. 如果 macOS 阻止首次打开，请在 Finder 中按住 Control 点击应用并选择
    **打开**，或进入 **系统设置 → 隐私与安全性 → 仍要打开**。当前发布包
@@ -52,7 +53,7 @@ Android App 可以使用相机或相册识别条码、二维码，在手机本�
 
 ### Windows
 
-1. 解压 `zhuomadashi-windows.zip`，并保持解压后的目录结构不变。
+1. 解压 `ScanInput-windows-x64.zip`，并保持解压后的目录结构不变。
 2. 运行 `DroidCodeScannerPC.exe`。
 3. 如果 Windows 防火墙询问是否允许访问，请允许局域网连接。
 
@@ -61,8 +62,8 @@ Android App 可以使用相机或相册识别条码、二维码，在手机本�
 
 ### Linux
 
-1. 解压 `zhuomadashi-linux.tar.gz`。
-2. 进入解压后的 `zhuomadashi-linux-x86_64-v1.0.2` 目录（具体目录名以包内
+1. 解压 `ScanInput-linux-x86_64.tar.gz`。
+2. 进入解压后的 `ScanInput-linux-x86_64` 目录（具体目录名以包内
    实际内容为准）。
 3. 按照包内 `RUN_GUIDE.txt` 安装运行所需的依赖。
 4. 执行：
